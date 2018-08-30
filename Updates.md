@@ -1,6 +1,6 @@
-## Updates
+# Updates
 
-# 8/29/2018 
+## 8/29/2018 
  * Madoka is on board
 
 

@@ -1,5 +1,5 @@
-# 8/29/2018 Updates
-## Madoka and Derek meeting to discuss project proposal for Fall 2018 (1.0 unit):
+## 8/29/2018
+### Madoka and Derek meeting to discuss project proposal for Fall 2018 (1.0 unit):
 
 _Over the summer: (1) collected wind measurement data in wind tunnel with no motors while changing tilt (pitch and roll) and created contour plot to of error produced (2)  attempted to verify data from wind tunnel tests out in field, but ran into problems with the daughter board_
 

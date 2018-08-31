@@ -11,7 +11,7 @@ _Over the summer: (1) collected wind measurement data in wind tunnel with no mot
 * 2a: research Picarro calibration system, calibration curve, and car aerodynamics
 * 2b: mount weather station and strap sensor to car while driving 10, 20, 30 mph (TBD)
 3. Deliverable:
-* Presentations: midterm in lab (date TBD), and final with Dr. Chen (date TBD)
+* Presentations: midterm in lab (**date TBD**), and final with Dr. Chen (**date TBD**)
 * final report: due finals week
 4. Expectation:
 * 3 hours in lab per week

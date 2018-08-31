@@ -15,5 +15,5 @@ _Over the summer: (1) collected wind measurement data in wind tunnel with no mot
 * final report: due finals week
 4. Expectation:
 * 3 hours in lab per week
-* Tuesdays and Thursdays after 1 pm
+* Tuesdays, Wednesdays, and Thursdays after 1 pm
 * every other Fridays after 3 pm

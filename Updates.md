@@ -17,3 +17,5 @@ _Over the summer: (1) collected wind measurement data in wind tunnel with no mot
 * 3 hours in lab per week
 * Tuesdays, Wednesdays, and Thursdays after 1 pm
 * every other Fridays after 3 pm
+## images
+![](https://ucmerced.box.com/shared/static/ifbikzm2ffli294otpaybkd8jol6l2oo.jpg)

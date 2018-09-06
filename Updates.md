@@ -17,5 +17,43 @@ _Over the summer: (1) collected wind measurement data in wind tunnel with no mot
 * 3 hours in lab per week
 * Tuesdays, Wednesdays, and Thursdays after 1 pm
 * every other Fridays after 3 pm
-## images
-![](https://ucmerced.box.com/shared/static/ifbikzm2ffli294otpaybkd8jol6l2oo.jpg)
+
+## 9/5/2018
+### Testing log
+
+Before testing:
+
+Derek and Madoka analyzed air flow with throttle on with smoke machine.
+
+[pictures goes here]
+
+Start Hover1_A voltage: 23.24 V
+Start Signal_A voltage: 11.49 V
+End Hover1_A voltage: 22.80 V
+End Signal_A voltage: 11.44 V
+
+Testing:
+
+F1_R00P00T50_Test1.txt
+
+Raw Roll: 0.48
+Raw Pitch: 0.00
+Raw Yaw: 83.32
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage: 22.80 V
+Start Signal_A voltage: 11.44 V
+End Hover1_A voltage: 22.38 V
+End Signal_A voltage: 11.44 V
+
+F1_R05P00T50_Test1.txt
+
+Raw Roll: 5.07
+Raw Pitch: 0.18
+Raw Yaw: 82.9
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage: 22.38 V
+Start Signal_A voltage: 11.44 V
+End Hover1_A voltage: 21.66 V
+End Signal_A voltage: 11.44 V
+
+This test has been retested because 2 minutes into first round, cardboard fell which definitely had an effect on the readings

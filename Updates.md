@@ -57,3 +57,25 @@ End Hover1_A voltage: 21.66 V
 End Signal_A voltage: 11.44 V
 
 This test has been retested because 2 minutes into first round, cardboard fell which definitely had an effect on the readings
+
+## 9/11/2018
+### Testing log
+
+Before testing:
+
+Derek and Madoka went over Gantt Chart for Fall 2018, which can be found in myBox
+
+Testing:
+
+F1_R10P00T50_Test1.txt
+
+Raw Roll: 10.2
+Raw Pitch: 0.1
+Raw Yaw: 81
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage: 22.03 V
+Start Signal_A voltage: 11.44 V
+End Hover1_A voltage: 21.33 V
+End Signal_A voltage: 11.43 V
+
+Total set up, testing, and clean up time: 30 minutes. Will use this information to calculate Gantt Chart.

@@ -79,3 +79,69 @@ End Hover1_A voltage: 21.33 V
 End Signal_A voltage: 11.43 V
 
 Total set up, testing, and clean up time: 30 minutes. Will use this information to calculate Gantt Chart.
+
+## 9/18/2018
+### Testing log
+
+F1_R15P00T50_Test1.txt
+
+Raw Roll: 14.8
+Raw Pitch: 0.2
+Raw Yaw: 83.3
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage: 21.75 V
+Start Signal_A voltage: 11.43 V
+End Hover1_A voltage: 20.99 V
+End Signal_A voltage: 11.43 V
+
+F1_R00P05T50_Test1.txt
+
+Raw Roll: -0.17
+Raw Pitch: 5.3
+Raw Yaw: 81.4
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage: 20.99 V
+Start Signal_A voltage: 11.43 V
+End Hover1_A voltage:  20.91 V
+End Signal_A voltage:  11.43 V
+
+F1_R00P10T50_Test1.txt
+
+Raw Roll: -0.03
+Raw Pitch: 9.9
+Raw Yaw: 81.4
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage: 20.91 V
+Start Signal_A voltage: 11.43 V
+End Hover1_A voltage:  20.36 V
+End Signal_A voltage:  11.42 V
+
+F1_R00P15T50_Test1.txt
+
+Raw Roll: 0.22
+Raw Pitch: 15.2
+Raw Yaw: 83.3
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage: 20.36 V
+Start Signal_A voltage: 11.42 V
+End Hover1_A voltage:  20.08 V
+End Signal_A voltage:  11.42 V
+
+**Hover1_A became low battery so swapped it to Hover1_B**
+*Do not let Hover1 batteries go below 20.5 V BEFORE test*
+
+-Hover1 and its radio stopped communicating so ending testing early today. 
+-Possibility: Wire broke when changing out battery.
+
+--STARTING NEXT TIME--
+F1_R00P-05T50_Test1.txt
+
+Raw Roll: 
+Raw Pitch: 
+Raw Yaw: 
+Battery names: Hover1_B, Signal_A
+Start Hover1_B voltage: 23.36 V
+Start Signal_A voltage: 11.42 V
+End Hover1_B voltage:  20.36 V
+End Signal_A voltage:  11.42 V
+

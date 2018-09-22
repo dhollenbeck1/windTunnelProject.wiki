@@ -133,15 +133,137 @@ End Signal_A voltage:  11.42 V
 -Hover1 and its radio stopped communicating so ending testing early today. 
 -Possibility: Wire broke when changing out battery.
 
---STARTING NEXT TIME--
+## 9/22/2018
+### Testing log
+
 F1_R00P-05T50_Test1.txt
 
-Raw Roll: 
-Raw Pitch: 
-Raw Yaw: 
+Raw Roll: 0.223
+Raw Pitch: -4.64
+Raw Yaw: 81.21
 Battery names: Hover1_B, Signal_A
-Start Hover1_B voltage: 23.36 V
+Start Hover1_B voltage: 23.33 V
 Start Signal_A voltage: 11.42 V
-End Hover1_B voltage:  20.36 V
+End Hover1_B voltage:  22.8 V
 End Signal_A voltage:  11.42 V
 
+F1_R00P-10T50_Test1.txt
+
+Raw Roll: 0.19
+Raw Pitch: -9.78
+Raw Yaw: 83.45
+Battery names: Hover1_B, Signal_A
+Start Hover1_B voltage: 22.8 V
+Start Signal_A voltage: 11.42 V
+End Hover1_B voltage:  22.4 V
+End Signal_A voltage:  11.42 V
+
+F1_R00P-15T50_Test1.txt
+
+Raw Roll: -0.44
+Raw Pitch: -14.98
+Raw Yaw: 83.55
+Battery names: Hover1_B, Signal_A
+Start Hover1_B voltage:  22.4 V
+Start Signal_A voltage: 11.41 V
+End Hover1_B voltage:   21.89 V
+End Signal_A voltage:  11.41 V
+
+F1_R05P05T50_Test1.txt
+
+Raw Roll: 4.75
+Raw Pitch: 5.44
+Raw Yaw: 81.88
+Battery names: Hover1_B, Signal_A
+Start Hover1_B voltage:  21.4 V
+Start Signal_A voltage: 11.41 V
+End Hover1_B voltage:   21.75 V
+End Signal_A voltage:  11.41 V
+
+F1_R05P10T50_Test1.txt
+
+Raw Roll: 9.97
+Raw Pitch: 5.42
+Raw Yaw: 83.15
+Battery names: Hover1_B, Signal_A
+Start Hover1_B voltage:  21.75 V
+Start Signal_A voltage: 11.41 V
+End Hover1_B voltage:   21.12 V
+End Signal_A voltage:  11.41 V
+
+F1_R15P5T50_Test1.txt
+
+Raw Roll: 15.88
+Raw Pitch: 5.45
+Raw Yaw: 83.4
+Battery names: Hover1_B, Signal_A
+Start Hover1_B voltage:  21.12 V
+Start Signal_A voltage: 11.41 V
+End Hover1_B voltage:   20.91 V
+End Signal_A voltage:   11.41 V
+
+F1_R05P10T50_Test1.txt
+
+Raw Roll: 4.88
+Raw Pitch: 10.36
+Raw Yaw: 82.47
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage: 23.22 V
+Start Signal_A voltage: 11.41 V
+End Hover1_A voltage:   22.57 V
+End Signal_A voltage:   11.40 V
+
+F1_R10P10T50_Test1.txt
+
+Raw Roll: 9.92
+Raw Pitch: 20.28
+Raw Yaw: 81.63
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage:  22.57 V
+Start Signal_A voltage:  11.40 V
+End Hover1_A voltage:    22.19 V
+End Signal_A voltage:    11.40 V
+
+F1_R5P15T50_Test1.txt
+
+Raw Roll: 5.16
+Raw Pitch: 15.23
+Raw Yaw: 82.19
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage:  22.19 V
+Start Signal_A voltage:  11.40 V
+End Hover1_A voltage:     21.75 V
+End Signal_A voltage:    11.40 V
+
+F1_R05P-05T50_Test1.txt
+
+Raw Roll: 4.85
+Raw Pitch: -4.70
+Raw Yaw: 83.2
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage:  21.57 V
+Start Signal_A voltage:  11.40 V
+End Hover1_A voltage:   21.47 V
+End Signal_A voltage:   11.40 V
+
+F1_R10P-05T50_Test1.txt
+
+Raw Roll: 9.76 
+Raw Pitch: -5.26
+Raw Yaw: 82.7
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage:  21.47 V
+Start Signal_A voltage:  11.40 V
+End Hover1_A voltage:    21.17 V
+End Signal_A voltage:    11.40 V
+
+F1_R15P-05T50_Test1.txt
+
+Raw Roll: 15.29
+Raw Pitch: -5.01
+Raw Yaw: 82.49
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage:  21.17 V
+Start Signal_A voltage:  11.40 V
+End Hover1_A voltage:    V
+End Signal_A voltage:    V

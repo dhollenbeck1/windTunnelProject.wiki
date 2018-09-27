@@ -270,3 +270,36 @@ End Signal_A voltage:    11.40 V
 
 ## 9/27/2018
 ### Testing log
+
+F1_R10P-10T50_Test1.txt
+
+Raw Roll: 9.9
+Raw Pitch: -10.2
+Raw Yaw: 82
+Battery names: Hover1_A, Signal_A
+Start Hover1_A voltage:  21.12 V
+Start Signal_A voltage:  11.40 V
+End Hover1_A voltage:    20.35 V
+End Signal_A voltage:    11.40 V
+
+F1_R05P-10T50_Test1.txt
+
+Raw Roll: 4.76
+Raw Pitch: -9.9
+Raw Yaw: 82
+Battery names: Hover1_B, Signal_A
+Start Hover1_B voltage:  23.81 V
+Start Signal_A voltage:  11.40 V
+End Hover1_B voltage:    23.15 V
+End Signal_A voltage:    11.40 V
+
+F1_R05P-15T50_Test1.txt
+
+Raw Roll: 4.9
+Raw Pitch: -14.7
+Raw Yaw: 82.8
+Battery names: Hover1_B, Signal_A
+Start Hover1_B voltage:  23.15 V
+Start Signal_A voltage:  11.40 V
+End Hover1_B voltage:    22.87 V
+End Signal_A voltage:    11.40 V

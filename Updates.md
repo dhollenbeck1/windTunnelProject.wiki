@@ -265,5 +265,8 @@ Raw Yaw: 82.49
 Battery names: Hover1_A, Signal_A
 Start Hover1_A voltage:  21.17 V
 Start Signal_A voltage:  11.40 V
-End Hover1_A voltage:    V
-End Signal_A voltage:    V
+End Hover1_A voltage:    21.12 V
+End Signal_A voltage:    11.40 V
+
+## 9/27/2018
+### Testing log
